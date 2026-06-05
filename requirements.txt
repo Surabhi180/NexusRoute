@@ -1,0 +1,29 @@
+# Workflow orchestration and hybrid RAG
+python-dotenv
+langchain>=0.3,<1
+langchain-community>=0.3,<0.4
+langchain-core>=0.3,<1
+langchain-groq>=0.3,<1
+langchain-huggingface>=0.3,<1
+langgraph>=0.6,<1
+faiss-cpu
+groq
+
+# Embeddings and speech recognition
+sentence-transformers
+torch
+transformers
+openai-whisper
+
+# For BM25 keyword search
+rank-bm25
+
+# Audio input/output and external services
+sounddevice
+pygame
+gTTS
+requests
+
+# Data utilities
+numpy
+pandas
