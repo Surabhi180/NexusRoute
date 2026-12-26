@@ -1,5 +1,7 @@
 An intelligent, **voice-enabled customer service system** that combines **Hybrid RAG (Retrieval-Augmented Generation)**, **LangGraph workflows**, and **multi-modal AI** to provide automated customer support for multiple companies (Amazon, Facebook, Apple).
 
+**[View project demo (video)](https://github.com/Surabhi180/NexusRoute/blob/main/NexusRoute_demo_video.mp4)**
+
 ## Run the project
 
 Prerequisites: Python 3.10 or newer, FFmpeg, an internet connection, and a Groq API key.
